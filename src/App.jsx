@@ -632,8 +632,53 @@ function App() {
                         <span className="mono">GRAVITY HOLDS US TOGETHER</span>
                     </div>
                 </section>
+                <section className="future-section section-pad" id="future">
+                    <Kicker index="07" meta="THE FUTURE OF OUR STAR">
+                        THE FUTURE OF THE SUN
+                    </Kicker>
+                    <div className="future-content">
+                        <div className="future-glow">
+                            <span className="future-sphere" />
+                            <span className="future-art-credit">ARTIST’S IMPRESSION</span>
+                        </div>
+                        <div className="future-copy">
+                            <span className="eyebrow mono">
+                                IN ABOUT 5 BILLION YEARS
+                            </span>
+                            <h2>
+                                A star’s
+                                <br />
+                                long farewell.
+                            </h2>
+                            <p>
+                                In about 5 billion years, the Sun will run low
+                                on core hydrogen and expand into a red giant. It
+                                will later shed its outer layers, leaving behind
+                                a slowly cooling white dwarf.
+                            </p>
+                            <div className="future-flow">
+                                <span>
+                                    MAIN SEQUENCE{" "}
+                                    <span className="mono">NOW</span>
+                                </span>
+                                <i>→</i>
+                                <span className="future-red">
+                                    RED GIANT{" "}
+                                    <span className="mono">
+                                        ~ 5 BILLION YEARS
+                                    </span>
+                                </span>
+                                <i>→</i>
+                                <span>
+                                    WHITE DWARF{" "}
+                                    <span className="mono">THE AFTERGLOW</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
                 <section className="mystery-section section-pad" id="mysteries">
-                    <Kicker index="07" meta="QUESTIONS THAT REMAIN">
+                    <Kicker index="08" meta="QUESTIONS THAT REMAIN">
                         OPEN QUESTIONS
                     </Kicker>
                     <div className="mystery-heading">
@@ -704,58 +749,12 @@ function App() {
                         </article>
                     </div>
                 </section>
-                <section className="future-section section-pad" id="future">
-                    <Kicker index="08" meta="THE FUTURE OF OUR STAR">
-                        THE FUTURE OF THE SUN
-                    </Kicker>
-                    <div className="future-content">
-                        <div className="future-glow">
-                            <span className="future-sphere" />
-                            <span className="future-art-credit">ARTIST’S IMPRESSION</span>
-                        </div>
-                        <div className="future-copy">
-                            <span className="eyebrow mono">
-                                IN ABOUT 5 BILLION YEARS
-                            </span>
-                            <h2>
-                                A star’s
-                                <br />
-                                long farewell.
-                            </h2>
-                            <p>
-                                In about 5 billion years, the Sun will run low
-                                on core hydrogen and expand into a red giant. It
-                                will later shed its outer layers, leaving behind
-                                a slowly cooling white dwarf.
-                            </p>
-                            <div className="future-flow">
-                                <span>
-                                    MAIN SEQUENCE{" "}
-                                    <span className="mono">NOW</span>
-                                </span>
-                                <i>→</i>
-                                <span className="future-red">
-                                    RED GIANT{" "}
-                                    <span className="mono">
-                                        ~ 5 BILLION YEARS
-                                    </span>
-                                </span>
-                                <i>→</i>
-                                <span>
-                                    WHITE DWARF{" "}
-                                    <span className="mono">THE AFTERGLOW</span>
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                </section>
                 <section className="references section-pad" id="references">
                     <Kicker index="09" meta="NASA · SCIENCE & MISSIONS">
                         FURTHER READING
                     </Kicker>
                     <div className="references-heading">
                         <h2>Keep exploring.</h2>
-                        <span className="mono">NASA · OFFICIAL SOURCES</span>
                     </div>
                     <div className="reference-list">
                         {sources.map(([number, title, subtitle, href]) => (
